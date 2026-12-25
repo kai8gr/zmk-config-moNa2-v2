@@ -58,12 +58,8 @@
 #else /* default: PMW3610 */
         /* cormoran さんの custom Studio RPC 対応 PMW3610 ドライバ。
            DYA Studio の「トラックボールセンサー」診断タブがこれを要求する。
-           (Zephyr 4.1 が純正 "pixart,pmw3610" ドライバを取り込んだため、
-            そもそも旧 compatible "pixart,pmw3610" はもう使えない。)
-
            軸の反転は devicetree ではなく
-           CONFIG_PMW3610_SWAP_XY / _INVERT_X / _INVERT_Y で指定する。
-           DYA Studio から実行時にも変更できる (mona2_r.conf 参照)。 */
+           CONFIG_PMW3610_SWAP_XY / _INVERT_X / _INVERT_Y で指定する (mona2_r.conf 参照)。 */
         compatible = "cormoran,pmw3610";
         reg = <0>;
         spi-max-frequency = <2000000>;
@@ -80,24 +76,42 @@
 
 /* ─────────────────────────────────────────────────────────────
    scroll_runtime_input_processor をスクロール変換器として上書き
+   ・listener 側の固定減速 &zip_scroll_scaler 1 60 (≒0.0167) に対して
+     57/50 (= 1.14x) を掛けて、DYA Studio で調整した実効感度 0.019 を再現。
+   ・y-invert; で DYA Studio の invertY: true を初期値として反映。
    ────────────────────────────────────────────────────── */
 &scroll_runtime_input_processor {
     x-codes = <INPUT_REL_X>;
     y-codes = <INPUT_REL_Y>;
     xy-to-scroll-enabled;
-    active-layers = <0x000000C0>; /* layer6 + layer7 */
-    scale-multiplier = <1>;
-    scale-divisor = <1>;   /* Studio UI の倍率がそのまま実効値 (1.0x基準)。固定減速は listener 側 zip_scroll_scaler */
+    y-invert;
+    active-layers = <0x000000C0>; /* layer6 (SCRL_W) + layer7 (SCRL_M) */
+    scale-multiplier = <57>;
+    scale-divisor = <50>;         /* 57/50 * 1/60 = 0.019 (DYA Studio調整値を再現) */
 };
 
 &mouse_runtime_input_processor {
 };
 
 /* ─────────────────────────────────────────────────────────────
-   kot149 mouse-gesture input processor (Phase 5)
-   トップレベルの新規ノードなので `/ { ... }` で包む
+   スローマウスレイヤー (kai8gr カスタム: Layer 4/5 で 0.25 倍速ポインタ)
    ────────────────────────────────────────────────────── */
 / {
+    smouse_runtime_input_processor: smouse_runtime_input_processor {
+        compatible = "zmk,input-processor-runtime";
+        processor-label = "smouse";
+        type = <INPUT_EV_REL>;
+        x-codes = <INPUT_REL_X>;
+        y-codes = <INPUT_REL_Y>;
+        active-layers = <0x00000030>; /* layer4 (MOUSE_W) + layer5 (MOUSE_M) */
+        scale-multiplier = <1>;
+        scale-divisor = <4>;          /* 0.25x (Studioで動的調整可) */
+        rotation-degrees = <0>;
+        track-remainders;
+        #input-processor-cells = <0>;
+    };
+
+    /* kot149 mouse-gesture input processor */
     mg: mouse_gesture {
         compatible = "zmk,input-processor-mouse-gesture";
         #input-processor-cells = <0>;
@@ -111,19 +125,17 @@
             bindings = <&kp ESC>;
         };
     };
+
     inertial_scroll: inertial_scroll {
         compatible = "zmk,input-processor-inertial-scroll";
         status = "okay";
         #input-processor-cells = <0>;
     };
-
 };
 
 &trackball_central_listener {
     status = "okay";
     device = <&trackball_central>;
-    /* Keep scroll independent of pointer scaling. Emit one step per 60
-     * counts: gentler than 1/40, while retaining a lower onset threshold
-     * than the original 1/100. Fractional counts are accumulated. */
-    input-processors = <&mg &scroll_runtime_input_processor &mouse_runtime_input_processor &zip_scroll_scaler 1 60 &inertial_scroll>;
+    /* scroll を mouse/smouse より先に通すことで、スクロール感度がポインタ倍率の影響を受けない */
+    input-processors = <&mg &scroll_runtime_input_processor &mouse_runtime_input_processor &smouse_runtime_input_processor &zip_scroll_scaler 1 60 &inertial_scroll>;
 };
