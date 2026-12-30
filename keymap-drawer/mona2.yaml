@@ -446,7 +446,7 @@ layers:
   - F8
   - F9
   - F10
-  - {t: ▽, type: trans}
+  - {t: MAC, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -489,7 +489,7 @@ layers:
   - F8
   - F9
   - F10
-  - {t: ▽, type: trans}
+  - {t: WIN, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
