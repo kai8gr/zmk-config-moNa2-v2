@@ -80,9 +80,9 @@ layers:
   - F14
   - LCTRL
   - LEFT ALT
-  - LANGUAGE 2
+  - Ctl+Alt+K
   - {t: SPACE, h: NUMCUR_M}
-  - {t: LANG1, h: MOUSE_M}
+  - {t: Ctl+Alt+J, h: MOUSE_M}
   - BACKSPACE
   - {t: RETURN, h: MARK_M}
   - LEFT SHIFT
