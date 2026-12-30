@@ -54,12 +54,12 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: LGUI}
+  - {t: A, h: LCTRL}
   - S
   - D
   - F
   - G
-  - RGUI
+  - RCTRL
   - H
   - J
   - K
@@ -78,7 +78,7 @@ layers:
   - .
   - /
   - F14
-  - LCTRL
+  - LEFT GUI
   - LEFT ALT
   - Ctl+Alt+K
   - {t: SPACE, h: NUMCUR_M}
@@ -145,7 +145,7 @@ layers:
   - '`'
   - ''''
   - ':'
-  - Gui+Ctl+Sft+4
+  - '&screenshot'
   - '-'
   - '='
   - '['
@@ -157,14 +157,14 @@ layers:
   - '"'
   - ;
   - {t: ▽, type: trans}
-  - Gui+SPACE
+  - '&cmd'
   - Sft+-
   - Sft+=
   - Sft+[
   - Sft+]
   - Sft+\
-  - LEFT GUI
   - LCTRL
+  - LEFT GUI
   - LEFT ALT
   - {t: ▽, type: trans}
   - {t: SPACE, h: BLE_M}
@@ -216,13 +216,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   MOUSE_M:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Gui+1
+  - Gui+2
+  - Gui+3
+  - Gui+4
+  - Gui+5
+  - Gui+6
+  - Gui+7
   - '&mkp MB3'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -319,9 +319,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Ctl+Alt+Gui+LEFT
-  - Ctl+Alt+RETURN
-  - Ctl+Alt+Gui+RIGHT
+  - Sft+Gui+LEFT
+  - Gui+UP
+  - Sft+Gui+RIGHT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -331,9 +331,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Ctl+Alt+LEFT
-  - Ctl+Alt+BACKSPACE
-  - Ctl+Alt+RIGHT
+  - Gui+LEFT
+  - Gui+DOWN
+  - Gui+RIGHT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -402,7 +402,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+R
+  - F5
   - '&mkp MB5'
   - {t: ▽, type: trans}
   - '&mkp MB1'
