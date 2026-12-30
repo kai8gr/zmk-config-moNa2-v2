@@ -80,9 +80,9 @@ layers:
   - F14
   - LEFT GUI
   - LEFT ALT
-  - Ctl+Alt+K
+  - '&ime_off_r'
   - {t: SPACE, h: NUMCUR_R}
-  - {t: Ctl+Alt+J, h: MOUSE_R}
+  - {t: '&ime_on_r', h: MOUSE_R}
   - BACKSPACE
   - {t: RETURN, h: MARK_R}
   - LEFT SHIFT
@@ -130,39 +130,39 @@ layers:
   - {t: RET, type: held}
   - RIGHT SHIFT
   MARK_R:
-  - Sft+1
-  - Sft+2
-  - Sft+3
-  - Sft+4
-  - Sft+5
-  - Sft+6
-  - Sft+7
-  - Sft+8
-  - Sft+9
-  - Sft+0
+  - '&ls_r N1'
+  - '&ls_r N2'
+  - '&ls_r N3'
+  - '&ls_r N4'
+  - '&ls_r N5'
+  - '&ls_r N6'
+  - '&ls_r N7'
+  - '&ls_r N8'
+  - '&ls_r N9'
+  - '&ls_r N0'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '`'
   - ''''
-  - ':'
-  - '&screenshot'
+  - '&ls_r SEMICOLON'
+  - '&screenshot_r'
   - '-'
   - '='
   - '['
   - ']'
   - \
-  - Sft+Z
+  - '&ls_r Z'
   - {t: ▽, type: trans}
-  - '~'
-  - '"'
+  - '&ls_r GRAVE'
+  - '&ls_r SINGLE_QUOTE'
   - ;
   - {t: ▽, type: trans}
-  - '&cmd'
-  - Sft+-
-  - Sft+=
-  - Sft+[
-  - Sft+]
-  - Sft+\
+  - '&cmd_r'
+  - '&ls_r MINUS'
+  - '&ls_r EQUAL'
+  - '&ls_r LBKT'
+  - '&ls_r RBKT'
+  - '&ls_r BACKSLASH'
   - LCTRL
   - LEFT GUI
   - LEFT ALT
@@ -216,13 +216,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   MOUSE_R:
-  - Gui+1
-  - Gui+2
-  - Gui+3
-  - Gui+4
-  - Gui+5
-  - Gui+6
-  - Gui+7
+  - '&lg_r N1'
+  - '&lg_r N2'
+  - '&lg_r N3'
+  - '&lg_r N4'
+  - '&lg_r N5'
+  - '&lg_r N6'
+  - '&lg_r N7'
   - '&mkp MB3'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -319,9 +319,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Sft+Gui+LEFT
-  - Gui+UP
-  - Sft+Gui+RIGHT
+  - '&lsg_r LEFT'
+  - '&lg_r UP'
+  - '&lsg_r RIGHT'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -331,9 +331,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+LEFT
-  - Gui+DOWN
-  - Gui+RIGHT
+  - '&lg_r LEFT'
+  - '&lg_r DOWN'
+  - '&lg_r RIGHT'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -413,7 +413,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ':'
+  - '&ls_r SEMICOLON'
   - {t: ▽, type: trans}
   - '&mkp MB4'
   - {t: ▽, type: trans}
