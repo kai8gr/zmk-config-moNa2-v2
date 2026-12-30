@@ -37,9 +37,9 @@ layers:
   - F14
   - LEFT GUI
   - LEFT ALT
-  - INT MUHENKAN
+  - LANGUAGE 2
   - {t: SPACE, h: NUMCUR_W}
-  - {t: INT HENKAN, h: MOUSE_W}
+  - {t: LANG1, h: MOUSE_W}
   - BACKSPACE
   - {t: RETURN, h: MARK_W}
   - LEFT SHIFT
