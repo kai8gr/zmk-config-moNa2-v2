@@ -156,6 +156,134 @@
                 <&macro_release>,
                 <&mo MACRO_PLACEHOLDER>;
         };
+
+        /* ── リモート用 (*_R) 修飾キー離し漏れ対策マクロ ──
+           BLE 送信間隔 (最大 15ms) を超えるウェイトを挟み、
+           修飾キーの押下→キー入力→逆順解放を確実に別パケットで送る。 */
+        ime_off_r: ime_off_r {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <25>;
+            tap-ms = <25>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp K>,
+                <&macro_release>,
+                <&kp LALT>,
+                <&kp LCTRL>;
+
+            label = "IME_OFF_R";
+        };
+
+        ime_on_r: ime_on_r {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <25>;
+            tap-ms = <25>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&kp LALT>,
+                <&macro_tap>,
+                <&kp J>,
+                <&macro_release>,
+                <&kp LALT>,
+                <&kp LCTRL>;
+
+            label = "IME_ON_R";
+        };
+
+        screenshot_r: screenshot_r {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <25>;
+            tap-ms = <25>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_GUI>,
+                <&kp RSHIFT>,
+                <&macro_tap>,
+                <&kp S>,
+                <&macro_release>,
+                <&kp RSHIFT>,
+                <&kp LEFT_GUI>;
+
+            label = "SCREENSHOT_R";
+        };
+
+        cmd_r: cmd_r {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <25>;
+            tap-ms = <25>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_GUI>,
+                <&kp RSHIFT>,
+                <&macro_tap>,
+                <&kp Z>,
+                <&macro_release>,
+                <&kp RSHIFT>,
+                <&kp LEFT_GUI>;
+
+            label = "CMD_R";
+        };
+
+        ls_r: ls_r {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            wait-ms = <20>;
+            tap-ms = <20>;
+            bindings =
+                <&macro_press>,
+                <&kp LSHFT>,
+                <&macro_tap>,
+                <&macro_param_1to1>,
+                <&kp MACRO_PLACEHOLDER>,
+                <&macro_release>,
+                <&kp LSHFT>;
+
+            label = "LS_R";
+        };
+
+        lg_r: lg_r {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            wait-ms = <25>;
+            tap-ms = <25>;
+            bindings =
+                <&macro_press>,
+                <&kp LGUI>,
+                <&macro_tap>,
+                <&macro_param_1to1>,
+                <&kp MACRO_PLACEHOLDER>,
+                <&macro_release>,
+                <&kp LGUI>;
+
+            label = "LG_R";
+        };
+
+        lsg_r: lsg_r {
+            compatible = "zmk,behavior-macro-one-param";
+            #binding-cells = <1>;
+            wait-ms = <25>;
+            tap-ms = <25>;
+            bindings =
+                <&macro_press>,
+                <&kp LSHFT>,
+                <&kp LGUI>,
+                <&macro_tap>,
+                <&macro_param_1to1>,
+                <&kp MACRO_PLACEHOLDER>,
+                <&macro_release>,
+                <&kp LGUI>,
+                <&kp LSHFT>;
+
+            label = "LSG_R";
+        };
     };
 
     behaviors {
@@ -175,6 +303,16 @@
 
             #binding-cells = <2>;
             tapping-term-ms = <200>;
+        };
+
+        lt_ime_on_r: lt_ime_on_r {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_IME_ON_R";
+            bindings = <&mo>, <&ime_on_r>;
+
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <150>;
         };
 
         // エンコーダ用 runtime-configurable sensor rotate (スクロール)
@@ -214,10 +352,10 @@
         base_r_layer {
             display-name = "BASE_R";
             bindings = <
-&kp Q             &kp W         &kp E         &kp R           &kp T                                       &kp Y          &kp U        &kp I      &kp O    &kp P
-&mt LCTRL A       &kp S         &kp D         &kp F           &kp G                         &kp RCTRL     &kp H          &kp J        &kp K      &kp L    &lt 5 MINUS
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V           &kp B        &lt 7 F13        &mt RSHIFT DELETE  &kp N     &kp M        &kp COMMA  &kp DOT  &kp SLASH
-&kp F14           &kp LEFT_GUI  &kp LEFT_ALT  &kp LC(LA(K))   &lt 9 SPACE  &lt 5 LC(LA(J))  &kp BACKSPACE      &lt 3 RETURN                               &kp LEFT_SHIFT
+&kp Q             &kp W         &kp E         &kp R       &kp T                                       &kp Y          &kp U        &kp I      &kp O    &kp P
+&mt LCTRL A       &kp S         &kp D         &kp F       &kp G                         &kp RCTRL     &kp H          &kp J        &kp K      &kp L    &lt 5 MINUS
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V       &kp B        &lt 7 F13        &mt RSHIFT DELETE  &kp N     &kp M        &kp COMMA  &kp DOT  &kp SLASH
+&kp F14           &kp LEFT_GUI  &kp LEFT_ALT  &ime_off_r  &lt 9 SPACE  &lt_ime_on_r 5 0  &kp BACKSPACE     &lt 3 RETURN                               &kp LEFT_SHIFT
             >;
 
             sensor-bindings = <&rsr_default>, <&inc_dec_kp C_VOL_DN C_VOL_UP>;
@@ -238,10 +376,10 @@
         mark_r_layer {
             display-name = "MARK_R";
             bindings = <
-&kp LS(N1)  &kp LS(N2)    &kp LS(N3)    &kp LS(N4)         &kp LS(N5)                              &kp LS(N6)     &kp LS(N7)     &kp LS(N8)    &kp LS(N9)    &kp LS(N0)
-&trans      &trans        &kp GRAVE     &kp SINGLE_QUOTE   &kp COLON                &screenshot    &kp MINUS      &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
-&kp LS(Z)   &trans        &kp TILDE     &kp DOUBLE_QUOTES  &kp SEMICOLON  &trans    &cmd           &kp LS(MINUS)  &kp LS(EQUAL)  &kp LS(LBKT)  &kp LS(RBKT)  &kp LS(BACKSLASH)
-&kp LCTRL   &kp LEFT_GUI  &kp LEFT_ALT  &trans             &lt 11 SPACE   &trans    &kp BACKSPACE  &kp RET                                                   &kp RIGHT_SHIFT
+&ls_r N1   &ls_r N2      &ls_r N3      &ls_r N4           &ls_r N5                                 &ls_r N6       &ls_r N7       &ls_r N8      &ls_r N9      &ls_r N0
+&trans     &trans        &kp GRAVE     &kp SINGLE_QUOTE   &ls_r SEMICOLON          &screenshot_r   &kp MINUS      &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
+&ls_r Z    &trans        &ls_r GRAVE   &ls_r SINGLE_QUOTE &kp SEMICOLON  &trans    &cmd_r          &ls_r MINUS    &ls_r EQUAL    &ls_r LBKT    &ls_r RBKT    &ls_r BACKSLASH
+&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &trans             &lt 11 SPACE   &trans    &kp BACKSPACE   &kp RET                                                   &kp RIGHT_SHIFT
             >;
 
             sensor-bindings = <&rsr_default>;
@@ -262,7 +400,7 @@
         mouse_r_layer {
             display-name = "MOUSE_R";
             bindings = <
-&kp LG(N1)  &kp LG(N2)  &kp LG(N3)  &kp LG(N4)  &kp LG(N5)                        &kp LG(N6)  &kp LG(N7)  &mkp MB3  &trans     &trans
+&lg_r N1    &lg_r N2    &lg_r N3    &lg_r N4    &lg_r N5                          &lg_r N6    &lg_r N7    &mkp MB3  &trans     &trans
 &trans      &trans      &trans      &trans      &trans                  &mkp MB5  &trans      &mkp MB1    &kp UP    &mkp MB2   &trans
 &kp LSHIFT  &trans      &trans      &trans      &trans      &mkp MB1    &mkp MB4  &trans      &kp LEFT    &kp DOWN  &kp RIGHT  &trans
 &trans      &trans      &trans      &trans      &trans      &trans      &trans    &trans                                       &trans
@@ -286,10 +424,10 @@
         scroll_r_layer {
             display-name = "SCRL_R";
             bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans            &trans        &trans             &trans
-&trans  &trans  &trans  &trans  &trans            &trans  &trans  &kp LS(LG(LEFT))  &kp LG(UP)    &kp LS(LG(RIGHT))  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &kp LG(LEFT)      &kp LG(DOWN)  &kp LG(RIGHT)      &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans                                                     &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans       &trans       &trans        &trans
+&trans  &trans  &trans  &trans  &trans            &trans  &trans  &lsg_r LEFT  &lg_r UP     &lsg_r RIGHT  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &lg_r LEFT   &lg_r DOWN   &lg_r RIGHT   &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans                                          &trans
             >;
 
             sensor-bindings = <&rsr_taskchange>;
@@ -308,10 +446,10 @@
         numcur_r_layer {
             display-name = "NUMCUR_R";
             bindings = <
-&kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                        &kp NUMBER_6  &kp NUMBER_7    &kp NUMBER_8    &kp NUMBER_9     &kp NUMBER_0
-&trans        &trans        &trans        &trans        &kp F5                  &mkp MB5    &trans        &mkp MB1        &kp UP_ARROW    &mkp MB2         &trans
-&kp LSHFT     &trans        &trans        &trans        &kp COLON     &trans    &mkp MB4    &trans        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans
-&trans        &trans        &trans        &trans        &trans        &trans    &trans      &lt 11 RETURN                                                  &trans
+&kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                           &kp NUMBER_6  &kp NUMBER_7    &kp NUMBER_8    &kp NUMBER_9     &kp NUMBER_0
+&trans        &trans        &trans        &trans        &kp F5                     &mkp MB5    &trans        &mkp MB1        &kp UP_ARROW    &mkp MB2         &trans
+&kp LSHFT     &trans        &trans        &trans        &ls_r SEMICOLON  &trans    &mkp MB4    &trans        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans
+&trans        &trans        &trans        &trans        &trans           &trans    &trans      &lt 11 RETURN                                                  &trans
             >;
         };
 
