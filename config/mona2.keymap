@@ -199,8 +199,8 @@
     keymap {
         compatible = "zmk,keymap";
 
-        win_layer {
-            display-name = "WIN";
+        base_layer {
+            display-name = "BASE";
             bindings = <
 &kp Q             &kp W         &kp E         &kp R           &kp T                                       &kp Y          &kp U        &kp I      &kp O    &kp P
 &mt LCTRL A       &kp S         &kp D         &kp F           &kp G                         &kp RCTRL     &kp H          &kp J        &kp K      &kp L    &lt 4 MINUS
@@ -211,8 +211,8 @@
             sensor-bindings = <&rsr_default>, <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
-        mac_layer {
-            display-name = "MAC";
+        base_r_layer {
+            display-name = "BASE_R";
             bindings = <
 &kp Q             &kp W         &kp E         &kp R           &kp T                                       &kp Y          &kp U        &kp I      &kp O    &kp P
 &mt LCTRL A       &kp S         &kp D         &kp F           &kp G                         &kp RCTRL     &kp H          &kp J        &kp K      &kp L    &lt 5 MINUS
@@ -223,8 +223,8 @@
             sensor-bindings = <&rsr_default>, <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
 
-        win_mark {
-            display-name = "MARK_W";
+        mark_layer {
+            display-name = "MARK";
             bindings = <
 &kp LS(N1)  &kp LS(N2)    &kp LS(N3)    &kp LS(N4)         &kp LS(N5)                              &kp LS(N6)     &kp LS(N7)     &kp LS(N8)    &kp LS(N9)    &kp LS(N0)
 &trans      &trans        &kp GRAVE     &kp SINGLE_QUOTE   &kp COLON                &screenshot    &kp MINUS      &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
@@ -235,8 +235,8 @@
             sensor-bindings = <&rsr_default>;
         };
 
-        mac_mark {
-            display-name = "MARK_M";
+        mark_r_layer {
+            display-name = "MARK_R";
             bindings = <
 &kp LS(N1)  &kp LS(N2)    &kp LS(N3)    &kp LS(N4)         &kp LS(N5)                              &kp LS(N6)     &kp LS(N7)     &kp LS(N8)    &kp LS(N9)    &kp LS(N0)
 &trans      &trans        &kp GRAVE     &kp SINGLE_QUOTE   &kp COLON                &screenshot    &kp MINUS      &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
@@ -247,8 +247,8 @@
             sensor-bindings = <&rsr_default>;
         };
 
-        win_mouse {
-            display-name = "MOUSE_W";
+        mouse_layer {
+            display-name = "MOUSE";
             bindings = <
 &kp LG(N1)  &kp LG(N2)  &kp LG(N3)  &kp LG(N4)  &kp LG(N5)                        &kp LG(N6)  &kp LG(N7)  &mkp MB3  &trans     &trans
 &trans      &trans      &trans      &trans      &trans                  &mkp MB5  &trans      &mkp MB1    &kp UP    &mkp MB2   &trans
@@ -259,8 +259,8 @@
             sensor-bindings = <&rsr_default>;
         };
 
-        mac_mouse {
-            display-name = "MOUSE_M";
+        mouse_r_layer {
+            display-name = "MOUSE_R";
             bindings = <
 &kp LG(N1)  &kp LG(N2)  &kp LG(N3)  &kp LG(N4)  &kp LG(N5)                        &kp LG(N6)  &kp LG(N7)  &mkp MB3  &trans     &trans
 &trans      &trans      &trans      &trans      &trans                  &mkp MB5  &trans      &mkp MB1    &kp UP    &mkp MB2   &trans
@@ -271,8 +271,8 @@
             sensor-bindings = <&rsr_default>;
         };
 
-        win_scroll {
-            display-name = "SCRL_W";
+        scroll_layer {
+            display-name = "SCRL";
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans            &trans        &trans             &trans
 &trans  &trans  &trans  &trans  &trans            &trans  &trans  &kp LS(LG(LEFT))  &kp LG(UP)    &kp LS(LG(RIGHT))  &trans
@@ -283,8 +283,8 @@
             sensor-bindings = <&rsr_taskchange>;
         };
 
-        mac_scroll {
-            display-name = "SCRL_M";
+        scroll_r_layer {
+            display-name = "SCRL_R";
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans            &trans        &trans             &trans
 &trans  &trans  &trans  &trans  &trans            &trans  &trans  &kp LS(LG(LEFT))  &kp LG(UP)    &kp LS(LG(RIGHT))  &trans
@@ -295,8 +295,8 @@
             sensor-bindings = <&rsr_taskchange>;
         };
 
-        win_numcur {
-            display-name = "NUMCUR_W";
+        numcur_layer {
+            display-name = "NUMCUR";
             bindings = <
 &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                        &kp NUMBER_6  &kp NUMBER_7    &kp NUMBER_8    &kp NUMBER_9     &kp NUMBER_0
 &trans        &trans        &trans        &trans        &kp F5                  &mkp MB5    &trans        &mkp MB1        &kp UP_ARROW    &mkp MB2         &trans
@@ -305,8 +305,8 @@
             >;
         };
 
-        mac_numcur {
-            display-name = "NUMCUR_M";
+        numcur_r_layer {
+            display-name = "NUMCUR_R";
             bindings = <
 &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                        &kp NUMBER_6  &kp NUMBER_7    &kp NUMBER_8    &kp NUMBER_9     &kp NUMBER_0
 &trans        &trans        &trans        &trans        &kp F5                  &mkp MB5    &trans        &mkp MB1        &kp UP_ARROW    &mkp MB2         &trans
@@ -315,8 +315,8 @@
             >;
         };
 
-        win_ble {
-            display-name = "BLE_W";
+        ble_layer {
+            display-name = "BLE";
             bindings = <
 &kp F1   &kp F2   &kp F3  &kp F4  &kp F5                          &bt BT_SEL 0      &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &kp F6   &kp F7   &kp F8  &kp F9  &kp F10            &to 1        &trans            &trans        &trans        &trans        &bt BT_CLR
@@ -325,8 +325,8 @@
             >;
         };
 
-        mac_ble {
-            display-name = "BLE_M";
+        ble_r_layer {
+            display-name = "BLE_R";
             bindings = <
 &kp F1   &kp F2   &kp F3  &kp F4  &kp F5                          &bt BT_SEL 0      &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &kp F6   &kp F7   &kp F8  &kp F9  &kp F10            &to 0        &trans            &trans        &trans        &trans        &bt BT_CLR

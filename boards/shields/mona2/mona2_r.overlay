@@ -85,7 +85,7 @@
     y-codes = <INPUT_REL_Y>;
     xy-to-scroll-enabled;
     y-invert;
-    active-layers = <0x000000C0>; /* layer6 (SCRL_W) + layer7 (SCRL_M) */
+    active-layers = <0x000000C0>; /* layer6 (SCRL) + layer7 (SCRL_R) */
     scale-multiplier = <57>;
     scale-divisor = <50>;         /* 57/50 * 1/60 = 0.019 (DYA Studio調整値を再現) */
 };
@@ -103,7 +103,7 @@
         type = <INPUT_EV_REL>;
         x-codes = <INPUT_REL_X>;
         y-codes = <INPUT_REL_Y>;
-        active-layers = <0x00000030>; /* layer4 (MOUSE_W) + layer5 (MOUSE_M) */
+        active-layers = <0x00000030>; /* layer4 (MOUSE) + layer5 (MOUSE_R) */
         scale-multiplier = <1>;
         scale-divisor = <4>;          /* 0.25x (Studioで動的調整可) */
         rotation-degrees = <0>;
