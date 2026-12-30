@@ -1,6 +1,6 @@
 layout: {zmk_keyboard: mona2}
 layers:
-  WIN:
+  BASE:
   - Q
   - W
   - E
@@ -21,13 +21,13 @@ layers:
   - J
   - K
   - L
-  - {t: '-', h: MOUSE_W}
+  - {t: '-', h: MOUSE}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
   - V
   - B
-  - {t: F13, h: SCRL_W}
+  - {t: F13, h: SCRL}
   - {t: DELETE, h: RSHIFT}
   - N
   - M
@@ -38,12 +38,12 @@ layers:
   - LEFT GUI
   - LEFT ALT
   - LANGUAGE 2
-  - {t: SPACE, h: NUMCUR_W}
-  - {t: LANG1, h: MOUSE_W}
+  - {t: SPACE, h: NUMCUR}
+  - {t: LANG1, h: MOUSE}
   - BACKSPACE
-  - {t: RETURN, h: MARK_W}
+  - {t: RETURN, h: MARK}
   - LEFT SHIFT
-  MAC:
+  BASE_R:
   - Q
   - W
   - E
@@ -64,13 +64,13 @@ layers:
   - J
   - K
   - L
-  - {t: '-', h: MOUSE_M}
+  - {t: '-', h: MOUSE_R}
   - {t: Z, h: LEFT SHIFT}
   - X
   - C
   - V
   - B
-  - {t: F13, h: SCRL_M}
+  - {t: F13, h: SCRL_R}
   - {t: DELETE, h: RSHIFT}
   - N
   - M
@@ -81,12 +81,12 @@ layers:
   - LEFT GUI
   - LEFT ALT
   - Ctl+Alt+K
-  - {t: SPACE, h: NUMCUR_M}
-  - {t: Ctl+Alt+J, h: MOUSE_M}
+  - {t: SPACE, h: NUMCUR_R}
+  - {t: Ctl+Alt+J, h: MOUSE_R}
   - BACKSPACE
-  - {t: RETURN, h: MARK_M}
+  - {t: RETURN, h: MARK_R}
   - LEFT SHIFT
-  MARK_W:
+  MARK:
   - Sft+1
   - Sft+2
   - Sft+3
@@ -124,12 +124,12 @@ layers:
   - LEFT GUI
   - LEFT ALT
   - {t: ▽, type: trans}
-  - {t: SPACE, h: BLE_W}
+  - {t: SPACE, h: BLE}
   - {t: ▽, type: trans}
   - BACKSPACE
   - {t: RET, type: held}
   - RIGHT SHIFT
-  MARK_M:
+  MARK_R:
   - Sft+1
   - Sft+2
   - Sft+3
@@ -167,12 +167,12 @@ layers:
   - LEFT GUI
   - LEFT ALT
   - {t: ▽, type: trans}
-  - {t: SPACE, h: BLE_M}
+  - {t: SPACE, h: BLE_R}
   - {t: ▽, type: trans}
   - BACKSPACE
   - {t: RET, type: held}
   - RIGHT SHIFT
-  MOUSE_W:
+  MOUSE:
   - Gui+1
   - Gui+2
   - Gui+3
@@ -215,7 +215,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  MOUSE_M:
+  MOUSE_R:
   - Gui+1
   - Gui+2
   - Gui+3
@@ -258,7 +258,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SCRL_W:
+  SCRL:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -301,7 +301,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SCRL_M:
+  SCRL_R:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -344,7 +344,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  NUMCUR_W:
+  NUMCUR:
   - '1'
   - '2'
   - '3'
@@ -385,9 +385,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: RETURN, h: BLE_W}
+  - {t: RETURN, h: BLE}
   - {t: ▽, type: trans}
-  NUMCUR_M:
+  NUMCUR_R:
   - '1'
   - '2'
   - '3'
@@ -428,9 +428,9 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: RETURN, h: BLE_M}
+  - {t: RETURN, h: BLE_R}
   - {t: ▽, type: trans}
-  BLE_W:
+  BLE:
   - F1
   - F2
   - F3
@@ -446,7 +446,7 @@ layers:
   - F8
   - F9
   - F10
-  - {t: MAC, h: toggle}
+  - {t: BASE_R, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -473,7 +473,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - BT CLR ALL
-  BLE_M:
+  BLE_R:
   - F1
   - F2
   - F3
@@ -489,7 +489,7 @@ layers:
   - F8
   - F9
   - F10
-  - {t: WIN, h: toggle}
+  - {t: BASE, h: toggle}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

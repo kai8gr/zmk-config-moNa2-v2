@@ -124,8 +124,8 @@ path.combo {
 }
 /* End Tabler Icons Cleanup */
 </style>
-<g transform="translate(30, 0)" class="layer-WIN">
-<text x="0" y="28" class="label" id="WIN">WIN:</text>
+<g transform="translate(30, 0)" class="layer-BASE">
+<text x="0" y="28" class="label" id="BASE">BASE:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -211,8 +211,8 @@ path.combo {
 <g transform="translate(700, 84)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">-</text>
-<a href="#MOUSE_W">
-<text x="0" y="24" class="key hold layer-activator">MOUSE_W</text>
+<a href="#MOUSE">
+<text x="0" y="24" class="key hold layer-activator">MOUSE</text>
 </a></g>
 <g transform="translate(28, 140)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -238,8 +238,8 @@ path.combo {
 <g transform="translate(308, 140)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">F13</text>
-<a href="#SCRL_W">
-<text x="0" y="24" class="key hold layer-activator">SCRL_W</text>
+<a href="#SCRL">
+<text x="0" y="24" class="key hold layer-activator">SCRL</text>
 </a></g>
 <g transform="translate(420, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -291,14 +291,14 @@ path.combo {
 <g transform="translate(252, 196)" class="key keypos-37">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">SPACE</text>
-<a href="#NUMCUR_W">
-<text x="0" y="24" class="key hold layer-activator"><tspan style="font-size: 88%">NUMCUR_W</tspan></text>
+<a href="#NUMCUR">
+<text x="0" y="24" class="key hold layer-activator">NUMCUR</text>
 </a></g>
 <g transform="translate(308, 196)" class="key keypos-38">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">LANG1</text>
-<a href="#MOUSE_W">
-<text x="0" y="24" class="key hold layer-activator">MOUSE_W</text>
+<a href="#MOUSE">
+<text x="0" y="24" class="key hold layer-activator">MOUSE</text>
 </a></g>
 <g transform="translate(420, 196)" class="key keypos-39">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -307,8 +307,8 @@ path.combo {
 <g transform="translate(476, 196)" class="key keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">RETURN</text>
-<a href="#MARK_W">
-<text x="0" y="24" class="key hold layer-activator">MARK_W</text>
+<a href="#MARK">
+<text x="0" y="24" class="key hold layer-activator">MARK</text>
 </a></g>
 <g transform="translate(700, 196)" class="key keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -318,8 +318,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 280)" class="layer-MAC">
-<text x="0" y="28" class="label" id="MAC">MAC:</text>
+<g transform="translate(30, 280)" class="layer-BASE_R">
+<text x="0" y="28" class="label" id="BASE_R">BASE_R:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -405,8 +405,8 @@ path.combo {
 <g transform="translate(700, 84)" class="key keypos-20">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">-</text>
-<a href="#MOUSE_M">
-<text x="0" y="24" class="key hold layer-activator">MOUSE_M</text>
+<a href="#MOUSE_R">
+<text x="0" y="24" class="key hold layer-activator">MOUSE_R</text>
 </a></g>
 <g transform="translate(28, 140)" class="key keypos-21">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -432,8 +432,8 @@ path.combo {
 <g transform="translate(308, 140)" class="key keypos-26">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">F13</text>
-<a href="#SCRL_M">
-<text x="0" y="24" class="key hold layer-activator">SCRL_M</text>
+<a href="#SCRL_R">
+<text x="0" y="24" class="key hold layer-activator">SCRL_R</text>
 </a></g>
 <g transform="translate(420, 140)" class="key keypos-27">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -485,16 +485,16 @@ path.combo {
 <g transform="translate(252, 196)" class="key keypos-37">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">SPACE</text>
-<a href="#NUMCUR_M">
-<text x="0" y="24" class="key hold layer-activator"><tspan style="font-size: 88%">NUMCUR_M</tspan></text>
+<a href="#NUMCUR_R">
+<text x="0" y="24" class="key hold layer-activator"><tspan style="font-size: 88%">NUMCUR_R</tspan></text>
 </a></g>
 <g transform="translate(308, 196)" class="key keypos-38">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">
 <tspan x="0" dy="-0.9em">Ctl+Alt</tspan><tspan x="0" dy="1.2em">+J</tspan>
 </text>
-<a href="#MOUSE_M">
-<text x="0" y="24" class="key hold layer-activator">MOUSE_M</text>
+<a href="#MOUSE_R">
+<text x="0" y="24" class="key hold layer-activator">MOUSE_R</text>
 </a></g>
 <g transform="translate(420, 196)" class="key keypos-39">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -503,8 +503,8 @@ path.combo {
 <g transform="translate(476, 196)" class="key keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">RETURN</text>
-<a href="#MARK_M">
-<text x="0" y="24" class="key hold layer-activator">MARK_M</text>
+<a href="#MARK_R">
+<text x="0" y="24" class="key hold layer-activator">MARK_R</text>
 </a></g>
 <g transform="translate(700, 196)" class="key keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -514,8 +514,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 560)" class="layer-MARK_W">
-<text x="0" y="28" class="label" id="MARK_W">MARK_W:</text>
+<g transform="translate(30, 560)" class="layer-MARK">
+<text x="0" y="28" class="label" id="MARK">MARK:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -672,8 +672,8 @@ path.combo {
 <g transform="translate(252, 196)" class="key keypos-37">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">SPACE</text>
-<a href="#BLE_W">
-<text x="0" y="24" class="key hold layer-activator">BLE_W</text>
+<a href="#BLE">
+<text x="0" y="24" class="key hold layer-activator">BLE</text>
 </a></g>
 <g transform="translate(308, 196)" class="key trans keypos-38">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -695,8 +695,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 840)" class="layer-MARK_M">
-<text x="0" y="28" class="label" id="MARK_M">MARK_M:</text>
+<g transform="translate(30, 840)" class="layer-MARK_R">
+<text x="0" y="28" class="label" id="MARK_R">MARK_R:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -853,8 +853,8 @@ path.combo {
 <g transform="translate(252, 196)" class="key keypos-37">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">SPACE</text>
-<a href="#BLE_M">
-<text x="0" y="24" class="key hold layer-activator">BLE_M</text>
+<a href="#BLE_R">
+<text x="0" y="24" class="key hold layer-activator">BLE_R</text>
 </a></g>
 <g transform="translate(308, 196)" class="key trans keypos-38">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -876,8 +876,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1120)" class="layer-MOUSE_W">
-<text x="0" y="28" class="label" id="MOUSE_W">MOUSE_W:</text>
+<g transform="translate(30, 1120)" class="layer-MOUSE">
+<text x="0" y="28" class="label" id="MOUSE">MOUSE:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1060,8 +1060,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1400)" class="layer-MOUSE_M">
-<text x="0" y="28" class="label" id="MOUSE_M">MOUSE_M:</text>
+<g transform="translate(30, 1400)" class="layer-MOUSE_R">
+<text x="0" y="28" class="label" id="MOUSE_R">MOUSE_R:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1244,8 +1244,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1680)" class="layer-SCRL_W">
-<text x="0" y="28" class="label" id="SCRL_W">SCRL_W:</text>
+<g transform="translate(30, 1680)" class="layer-SCRL">
+<text x="0" y="28" class="label" id="SCRL">SCRL:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1426,8 +1426,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 1960)" class="layer-SCRL_M">
-<text x="0" y="28" class="label" id="SCRL_M">SCRL_M:</text>
+<g transform="translate(30, 1960)" class="layer-SCRL_R">
+<text x="0" y="28" class="label" id="SCRL_R">SCRL_R:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key trans keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1608,8 +1608,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2240)" class="layer-NUMCUR_W">
-<text x="0" y="28" class="label" id="NUMCUR_W">NUMCUR_W:</text>
+<g transform="translate(30, 2240)" class="layer-NUMCUR">
+<text x="0" y="28" class="label" id="NUMCUR">NUMCUR:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1789,8 +1789,8 @@ path.combo {
 <g transform="translate(476, 196)" class="key keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">RETURN</text>
-<a href="#BLE_W">
-<text x="0" y="24" class="key hold layer-activator">BLE_W</text>
+<a href="#BLE">
+<text x="0" y="24" class="key hold layer-activator">BLE</text>
 </a></g>
 <g transform="translate(700, 196)" class="key trans keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1798,8 +1798,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2520)" class="layer-NUMCUR_M">
-<text x="0" y="28" class="label" id="NUMCUR_M">NUMCUR_M:</text>
+<g transform="translate(30, 2520)" class="layer-NUMCUR_R">
+<text x="0" y="28" class="label" id="NUMCUR_R">NUMCUR_R:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -1979,8 +1979,8 @@ path.combo {
 <g transform="translate(476, 196)" class="key keypos-40">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">RETURN</text>
-<a href="#BLE_M">
-<text x="0" y="24" class="key hold layer-activator">BLE_M</text>
+<a href="#BLE_R">
+<text x="0" y="24" class="key hold layer-activator">BLE_R</text>
 </a></g>
 <g transform="translate(700, 196)" class="key trans keypos-41">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key trans"/>
@@ -1988,8 +1988,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 2800)" class="layer-BLE_W">
-<text x="0" y="28" class="label" id="BLE_W">BLE_W:</text>
+<g transform="translate(30, 2800)" class="layer-BLE">
+<text x="0" y="28" class="label" id="BLE">BLE:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -2058,8 +2058,8 @@ path.combo {
 </g>
 <g transform="translate(420, 84)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#MAC">
-<text x="0" y="0" class="key tap layer-activator">MAC</text>
+<a href="#BASE_R">
+<text x="0" y="0" class="key tap layer-activator">BASE_R</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(476, 84)" class="key trans keypos-16">
@@ -2170,8 +2170,8 @@ path.combo {
 </g>
 </g>
 </g>
-<g transform="translate(30, 3080)" class="layer-BLE_M">
-<text x="0" y="28" class="label" id="BLE_M">BLE_M:</text>
+<g transform="translate(30, 3080)" class="layer-BLE_R">
+<text x="0" y="28" class="label" id="BLE_R">BLE_R:</text>
 <g transform="translate(0, 56)">
 <g transform="translate(28, 28)" class="key keypos-0">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
@@ -2240,8 +2240,8 @@ path.combo {
 </g>
 <g transform="translate(420, 84)" class="key keypos-15">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
-<a href="#WIN">
-<text x="0" y="0" class="key tap layer-activator">WIN</text>
+<a href="#BASE">
+<text x="0" y="0" class="key tap layer-activator">BASE</text>
 </a><text x="0" y="24" class="key hold">toggle</text>
 </g>
 <g transform="translate(476, 84)" class="key trans keypos-16">
