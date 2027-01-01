@@ -123,21 +123,6 @@
             label = "SCREENSHOT";
         };
 
-        cmd: cmd {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LEFT_GUI &kp RSHIFT>,
-                <&macro_wait_time 20>,
-                <&macro_tap>,
-                <&kp Z>,
-                <&macro_release>,
-                <&kp LEFT_GUI &kp RSHIFT>;
-
-            label = "CMD";
-        };
-
         lm: lm {
             compatible = "zmk,behavior-macro-two-param";
             wait-ms = <0>;
@@ -214,22 +199,22 @@
             label = "SCREENSHOT_R";
         };
 
-        cmd_r: cmd_r {
+        ctrl_shift_d_r: ctrl_shift_d_r {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             wait-ms = <25>;
             tap-ms = <25>;
             bindings =
                 <&macro_press>,
-                <&kp LEFT_GUI>,
-                <&kp RSHIFT>,
+                <&kp LCTRL>,
+                <&kp LSHFT>,
                 <&macro_tap>,
-                <&kp Z>,
+                <&kp D>,
                 <&macro_release>,
-                <&kp RSHIFT>,
-                <&kp LEFT_GUI>;
+                <&kp LSHFT>,
+                <&kp LCTRL>;
 
-            label = "CMD_R";
+            label = "CTRL_SHIFT_D_R";
         };
 
         ls_r: ls_r {
@@ -366,7 +351,7 @@
             bindings = <
 &kp LS(N1)  &kp LS(N2)    &kp LS(N3)    &kp LS(N4)         &kp LS(N5)                              &kp LS(N6)     &kp LS(N7)     &kp LS(N8)    &kp LS(N9)    &kp LS(N0)
 &trans      &trans        &kp GRAVE     &kp SINGLE_QUOTE   &kp COLON                &screenshot    &kp MINUS      &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
-&kp LS(Z)   &trans        &kp TILDE     &kp DOUBLE_QUOTES  &kp SEMICOLON  &trans    &cmd           &kp LS(MINUS)  &kp LS(EQUAL)  &kp LS(LBKT)  &kp LS(RBKT)  &kp LS(BACKSLASH)
+&kp LS(Z)   &trans        &kp TILDE     &kp DOUBLE_QUOTES  &kp SEMICOLON  &trans    &kp LC(LS(D))  &kp LS(MINUS)  &kp LS(EQUAL)  &kp LS(LBKT)  &kp LS(RBKT)  &kp LS(BACKSLASH)
 &kp LCTRL   &kp LEFT_GUI  &kp LEFT_ALT  &trans             &lt 10 SPACE   &trans    &kp BACKSPACE  &kp RET                                                   &kp RIGHT_SHIFT
             >;
 
@@ -376,10 +361,10 @@
         mark_r_layer {
             display-name = "MARK_R";
             bindings = <
-&ls_r N1   &ls_r N2      &ls_r N3      &ls_r N4           &ls_r N5                                 &ls_r N6       &ls_r N7       &ls_r N8      &ls_r N9      &ls_r N0
-&trans     &trans        &kp GRAVE     &kp SINGLE_QUOTE   &ls_r SEMICOLON          &screenshot_r   &kp MINUS      &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
-&ls_r Z    &trans        &ls_r GRAVE   &ls_r SINGLE_QUOTE &kp SEMICOLON  &trans    &cmd_r          &ls_r MINUS    &ls_r EQUAL    &ls_r LBKT    &ls_r RBKT    &ls_r BACKSLASH
-&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &trans             &lt 11 SPACE   &trans    &kp BACKSPACE   &kp RET                                                   &kp RIGHT_SHIFT
+&ls_r N1   &ls_r N2      &ls_r N3      &ls_r N4           &ls_r N5                                 &ls_r N6        &ls_r N7       &ls_r N8      &ls_r N9      &ls_r N0
+&trans     &trans        &kp GRAVE     &kp SINGLE_QUOTE   &ls_r SEMICOLON          &screenshot_r   &kp MINUS       &kp EQUAL      &kp LBKT      &kp RBKT      &kp BACKSLASH
+&ls_r Z    &trans        &ls_r GRAVE   &ls_r SINGLE_QUOTE &kp SEMICOLON  &trans    &ctrl_shift_d_r &ls_r MINUS     &ls_r EQUAL    &ls_r LBKT    &ls_r RBKT    &ls_r BACKSLASH
+&kp LCTRL  &kp LEFT_GUI  &kp LEFT_ALT  &trans             &lt 11 SPACE   &trans    &kp BACKSPACE   &kp RET                                                    &kp RIGHT_SHIFT
             >;
 
             sensor-bindings = <&rsr_default>;
