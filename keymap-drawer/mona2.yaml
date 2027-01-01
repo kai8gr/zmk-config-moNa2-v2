@@ -114,7 +114,7 @@ layers:
   - '"'
   - ;
   - {t: ▽, type: trans}
-  - '&cmd'
+  - Ctl+Sft+D
   - Sft+-
   - Sft+=
   - Sft+[
@@ -157,7 +157,7 @@ layers:
   - '&ls_r SINGLE_QUOTE'
   - ;
   - {t: ▽, type: trans}
-  - '&cmd_r'
+  - '&ctrl_shift_d_r'
   - '&ls_r MINUS'
   - '&ls_r EQUAL'
   - '&ls_r LBKT'
